@@ -1,0 +1,931 @@
+Config index write to /Users/dev/.opentrons/config.json failed: [Errno 1] Operation not permitted: '/Users/dev/.opentrons/config.json'
+/Users/dev/.opentrons/robot_settings.json not found. Loading defaults
+Deck calibration not found.
+/Users/dev/.opentrons/deck_calibration.json not found. Loading defaults
+Setting Temperature Module temperature to 60.0 °C (rounded off to nearest integer)
+Delaying for 10 minutes and 0.0 seconds
+Pausing robot operation: Hold complete. Ensure stock tubes are open before mixing.
+Picking up tip from A1 of Opentrons OT-2 96 Tip Rack 300 µL on slot 9
+Aspirating 240.0 uL from C1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Dispensing 40.0 uL into B2 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into C4 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into D6 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into B1 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into C3 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into D5 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Aspirating 240.0 uL from C1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Dispensing 40.0 uL into A6 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into C2 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into D4 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into A5 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into C1 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into D3 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Aspirating 240.0 uL from C1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Dispensing 40.0 uL into A4 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into B6 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into D2 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into A3 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into B5 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into D1 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Aspirating 240.0 uL from C1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Dispensing 40.0 uL into A2 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into B4 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into C6 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into A1 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into B3 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dispensing 40.0 uL into C5 of Ibidi 384 Well Plate 50 µL on slot 1 at 30.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from A1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Aspirating 20.0 uL from A1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 7.56 uL/sec
+Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 7.56 uL/sec
+Blowing out at B1 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Aspirating 20.0 uL from A1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 7.56 uL/sec
+Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 7.56 uL/sec
+Blowing out at B1 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Aspirating 20.0 uL from A1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 7.56 uL/sec
+Dispensing 20.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 7.56 uL/sec
+Blowing out at A4 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Aspirating 10.0 uL from A1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 7.56 uL/sec
+Dispensing 10.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 7.56 uL/sec
+Blowing out at A3 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Dropping tip into Trash Bin on slot 12
+Picking up tip from B1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Mixing 10 times with a volume of 20.0 ul
+	Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Blowing out at A2 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 20.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Blowing out at B3 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Aspirating 10.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 10.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Blowing out at B4 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 20.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Blowing out at B5 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Blowing out at B1 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Aspirating 20.0 uL from A2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Mixing 10 times with a volume of 20.0 ul
+	Aspirating 20.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 20.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 20.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Aspirating 10.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 10.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Blowing out at A5 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Aspirating 20.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 20.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Blowing out at A4 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Aspirating 10.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 10.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Blowing out at A3 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Dropping tip into Trash Bin on slot 12
+Picking up tip from C1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Aspirating 10.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 10.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Blowing out at A5 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Dropping tip into Trash Bin on slot 12
+Picking up tip from D1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Aspirating 20.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 20.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Blowing out at B3 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Aspirating 10.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 10.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Blowing out at B4 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Dropping tip into Trash Bin on slot 12
+Picking up tip from E1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Aspirating 10.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 10.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Aspirating 10.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 10.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Blowing out at B2 of Custom Heater Block on Temperature Module GEN1 on slot 3
+Dropping tip into Trash Bin on slot 12
+Picking up tip from F1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Aspirating 5.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from B1 of Opentrons OT-2 96 Tip Rack 300 µL on slot 9
+Aspirating 220.0 uL from C1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Dispensing 220.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Mixing 18 times with a volume of 175.0 ul
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from G1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 3.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 3.0 uL into B2 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at B2 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to B2 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 4.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 4.0 uL into C4 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at C4 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to C4 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 5.0 uL from A3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 5.0 uL into D6 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at D6 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to D6 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Dropping tip into Trash Bin on slot 12
+Picking up tip from H1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Aspirating 5.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from C1 of Opentrons OT-2 96 Tip Rack 300 µL on slot 9
+Aspirating 220.0 uL from C1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Dispensing 220.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Mixing 18 times with a volume of 175.0 ul
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from A2 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 3.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 3.0 uL into B1 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at B1 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to B1 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 4.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 4.0 uL into C3 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at C3 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to C3 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 5.0 uL from A4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 5.0 uL into D5 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at D5 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to D5 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Dropping tip into Trash Bin on slot 12
+Picking up tip from B2 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Aspirating 5.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from D1 of Opentrons OT-2 96 Tip Rack 300 µL on slot 9
+Aspirating 220.0 uL from C1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Dispensing 220.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Mixing 18 times with a volume of 175.0 ul
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from C2 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 3.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 3.0 uL into A6 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at A6 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to A6 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 4.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 4.0 uL into C2 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at C2 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to C2 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 5.0 uL from A5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 5.0 uL into D4 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at D4 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to D4 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Dropping tip into Trash Bin on slot 12
+Picking up tip from D2 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Aspirating 5.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from E1 of Opentrons OT-2 96 Tip Rack 300 µL on slot 9
+Aspirating 220.0 uL from C1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Dispensing 220.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Mixing 18 times with a volume of 175.0 ul
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from E2 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 3.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 3.0 uL into A5 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at A5 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to A5 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 4.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 4.0 uL into C1 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at C1 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to C1 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 5.0 uL from B1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 5.0 uL into D3 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at D3 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to D3 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Dropping tip into Trash Bin on slot 12
+Picking up tip from F2 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Aspirating 5.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from F1 of Opentrons OT-2 96 Tip Rack 300 µL on slot 9
+Aspirating 220.0 uL from C1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Dispensing 220.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Mixing 18 times with a volume of 175.0 ul
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from G2 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 3.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 3.0 uL into A4 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at A4 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to A4 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 4.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 4.0 uL into B6 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at B6 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to B6 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 5.0 uL from B2 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 5.0 uL into D2 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at D2 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to D2 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Dropping tip into Trash Bin on slot 12
+Picking up tip from H2 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Aspirating 5.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from G1 of Opentrons OT-2 96 Tip Rack 300 µL on slot 9
+Aspirating 220.0 uL from C1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Dispensing 220.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Mixing 18 times with a volume of 175.0 ul
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from A3 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 3.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 3.0 uL into A3 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at A3 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to A3 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 4.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 4.0 uL into B5 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at B5 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to B5 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 5.0 uL from B3 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 5.0 uL into D1 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at D1 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to D1 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Dropping tip into Trash Bin on slot 12
+Picking up tip from B3 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Aspirating 5.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from H1 of Opentrons OT-2 96 Tip Rack 300 µL on slot 9
+Aspirating 220.0 uL from C1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Dispensing 220.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Mixing 18 times with a volume of 175.0 ul
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from C3 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 3.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 3.0 uL into A2 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at A2 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to A2 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 4.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 4.0 uL into B4 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at B4 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to B4 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 5.0 uL from B4 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 5.0 uL into C6 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at C6 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to C6 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Dropping tip into Trash Bin on slot 12
+Picking up tip from D3 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Mixing 10 times with a volume of 15.0 ul
+	Aspirating 15.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Aspirating 15.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+	Dispensing 15.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Aspirating 5.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 20.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from A2 of Opentrons OT-2 96 Tip Rack 300 µL on slot 9
+Aspirating 220.0 uL from C1 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Dispensing 220.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 30.0 uL/sec
+Mixing 18 times with a volume of 175.0 ul
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Aspirating 175.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+	Dispensing 175.0 uL into B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 70.0 uL/sec
+Dropping tip into Trash Bin on slot 12
+Picking up tip from E3 of Opentrons OT-2 96 Tip Rack 20 µL on slot 6
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 3.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 3.0 uL into A1 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at A1 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to A1 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 4.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 4.0 uL into B3 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at B3 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to B3 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Aspirating 5.0 uL from B5 of Custom Heater Block on Temperature Module GEN1 on slot 3 at 10.0 uL/sec
+Dispensing 5.0 uL into C5 of Ibidi 384 Well Plate 50 µL on slot 1 at 5.0 uL/sec
+Blowing out at C5 of Ibidi 384 Well Plate 50 µL on slot 1
+Moving to C5 of Ibidi 384 Well Plate 50 µL on slot 1
+Delaying for 0 minutes and 1.0 seconds
+Dropping tip into Trash Bin on slot 12
+Deactivating Temperature Module
+Pausing robot operation: Protocol complete. Temperature module is now off.

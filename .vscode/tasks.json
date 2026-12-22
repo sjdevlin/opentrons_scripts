@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Create venv (python3.10)",
+      "type": "shell",
+      "command": "python3.10 -m venv .venv",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Install dev deps",
+      "type": "shell",
+      "command": ".venv/bin/pip install -r requirements-dev.txt",
+      "options": { "cwd": "${workspaceFolder}" },
+      "dependsOn": "Create venv (python3.10)",
+      "problemMatcher": []
+    },
+    {
+      "label": "Test",
+      "type": "shell",
+      "command": ".venv/bin/pytest",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Format",
+      "type": "shell",
+      "command": ".venv/bin/isort . && .venv/bin/black .",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Lint",
+      "type": "shell",
+      "command": ".venv/bin/flake8 src tests",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}
